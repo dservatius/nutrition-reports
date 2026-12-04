@@ -1,0 +1,5 @@
+__pycache__/
+*.webloc
+email_draft.html
+generate_report.py
+report_template.html
